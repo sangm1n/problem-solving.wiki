@@ -2,3 +2,6 @@
 #### BFS
 - [BOJ 2589](https://www.acmicpc.net/problem/2589)
 - [BOJ 13459](https://www.acmicpc.net/problem/13459)
+
+#### Sorting
+- [BOJ 1205](https://www.acmicpc.net/problem/1205)
