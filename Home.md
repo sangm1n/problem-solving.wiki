@@ -5,3 +5,4 @@
 
 #### Sorting
 - [BOJ 1205](https://www.acmicpc.net/problem/1205)
+- [BOJ 1744](https://www.acmicpc.net/problem/1744)
