@@ -8,6 +8,9 @@
 - [BOJ 13459 - 구슬 탈출](https://www.acmicpc.net/problem/13459)
 - [BOJ 13460 - 구슬 탈출 2](https://www.acmicpc.net/problem/13460)
 
+#### Binary Search
+- [BOJ 3079 - 입국심사](https://www.acmicpc.net/problem/3079)
+
 #### Sorting
 - [BOJ 1205 - 등수 구하기](https://www.acmicpc.net/problem/1205)
 - [BOJ 1744 - 수 묶기](https://www.acmicpc.net/problem/1744)
