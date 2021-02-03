@@ -13,6 +13,9 @@
 - [BOJ 3079 - 입국심사](https://www.acmicpc.net/problem/3079)
 - [BOJ 7453 - 합이 0인 네 정수](https://www.acmicpc.net/problem/7453)
 
+#### Dynamic Programming
+- [BOJ 1965 - 상자넣기](https://www.acmicpc.net/problem/1965)
+
 #### Sorting
 - [BOJ 1205 - 등수 구하기](https://www.acmicpc.net/problem/1205)
 - [BOJ 1744 - 수 묶기](https://www.acmicpc.net/problem/1744)
