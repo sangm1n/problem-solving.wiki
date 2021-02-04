@@ -15,6 +15,7 @@
 
 #### Dynamic Programming
 - [BOJ 1965 - 상자넣기](https://www.acmicpc.net/problem/1965)
+- [BOJ 2565 - 전깃줄](https://www.acmicpc.net/problem/2565)
 
 #### Sorting
 - [BOJ 1205 - 등수 구하기](https://www.acmicpc.net/problem/1205)
