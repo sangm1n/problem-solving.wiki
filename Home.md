@@ -6,6 +6,7 @@
 - [BOJ 1707 - 이분 그래프](https://www.acmicpc.net/problem/1707)
 - [BOJ 2206 - 벽 부수고 이동하기](https://www.acmicpc.net/problem/2206)
 - [BOJ 2589 - 보물섬](https://www.acmicpc.net/problem/2589)
+- [BOJ 3055 - 탈출](https://www.acmicpc.net/problem/3055)
 - [BOJ 13459 - 구슬 탈출](https://www.acmicpc.net/problem/13459)
 - [BOJ 13460 - 구슬 탈출 2](https://www.acmicpc.net/problem/13460)
 
