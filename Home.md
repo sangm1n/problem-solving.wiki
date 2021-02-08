@@ -19,6 +19,9 @@
 - [BOJ 2565 - 전깃줄](https://www.acmicpc.net/problem/2565)
 - [BOJ 11066 - 파일 합치기](https://www.acmicpc.net/problem/11066)
 
+#### Knapsack Problem
+- [BOJ 1535 - 안녕](https://www.acmicpc.net/problem/1535)
+- [BOJ 3067 - Coins](https://www.acmicpc.net/problem/3067)
 
 #### Sorting
 - [BOJ 1205 - 등수 구하기](https://www.acmicpc.net/problem/1205)
