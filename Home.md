@@ -22,6 +22,7 @@
 #### Knapsack Problem
 - [BOJ 1535 - 안녕](https://www.acmicpc.net/problem/1535)
 - [BOJ 3067 - Coins](https://www.acmicpc.net/problem/3067)
+- [BOJ 7579 - 앱](https://www.acmicpc.net/problem/7579)
 
 #### Sorting
 - [BOJ 1205 - 등수 구하기](https://www.acmicpc.net/problem/1205)
