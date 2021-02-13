@@ -16,6 +16,7 @@
 
 #### Dynamic Programming
 - [BOJ 1965 - 상자넣기](https://www.acmicpc.net/problem/1965)
+- [BOJ 2169 - 로봇 조종하기](https://www.acmicpc.net/problem/2169)
 - [BOJ 2565 - 전깃줄](https://www.acmicpc.net/problem/2565)
 - [BOJ 11066 - 파일 합치기](https://www.acmicpc.net/problem/11066)
 
