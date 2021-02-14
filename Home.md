@@ -22,6 +22,7 @@
 
 #### Knapsack Problem
 - [BOJ 1535 - 안녕](https://www.acmicpc.net/problem/1535)
+- [BOJ 2629 - 양팔저울](https://www.acmicpc.net/problem/2629)
 - [BOJ 3067 - Coins](https://www.acmicpc.net/problem/3067)
 - [BOJ 7579 - 앱](https://www.acmicpc.net/problem/7579)
 - [BOJ 12920 - 평범한 배낭 2](https://www.acmicpc.net/problem/12920)
