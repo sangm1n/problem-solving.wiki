@@ -30,3 +30,6 @@
 #### Sorting
 - [BOJ 1205 - 등수 구하기](https://www.acmicpc.net/problem/1205)
 - [BOJ 1744 - 수 묶기](https://www.acmicpc.net/problem/1744)
+
+#### Priority Queue
+- [BOJ 2075 - N번째 큰 수](https://www.acmicpc.net/problem/2075)
