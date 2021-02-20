@@ -33,3 +33,6 @@
 
 #### Priority Queue
 - [BOJ 2075 - N번째 큰 수](https://www.acmicpc.net/problem/2075)
+
+#### Prefix Sum
+- [BOJ 3020- 개똥벌레](https://www.acmicpc.net/problem/3020)
