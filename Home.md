@@ -34,6 +34,7 @@
 #### Dijkstra
 - [BOJ 2665 - 미로만들기](https://www.acmicpc.net/problem/2665)
 - [BOJ 9694 - 무엇을 아느냐가 아니라 누구를 아느냐가 문제다](https://www.acmicpc.net/problem/9694)
+- [BOJ 17940 - 지하철](https://www.acmicpc.net/problem/17940)
 
 #### Priority Queue
 - [BOJ 2075 - N번째 큰 수](https://www.acmicpc.net/problem/2075)
