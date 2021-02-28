@@ -31,9 +31,10 @@
 - [BOJ 1205 - 등수 구하기](https://www.acmicpc.net/problem/1205)
 - [BOJ 1744 - 수 묶기](https://www.acmicpc.net/problem/1744)
 
-#### Dijkstra
+#### Shortest Path
 - [BOJ 2665 - 미로만들기](https://www.acmicpc.net/problem/2665)
 - [BOJ 9694 - 무엇을 아느냐가 아니라 누구를 아느냐가 문제다](https://www.acmicpc.net/problem/9694)
+- [BOJ 11657 - 타임머신](https://www.acmicpc.net/problem/11657)
 - [BOJ 17940 - 지하철](https://www.acmicpc.net/problem/17940)
 
 #### Priority Queue
