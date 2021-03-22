@@ -1,6 +1,6 @@
 ## 다시 풀어볼 문제들 (2021.01.23 ~ )
 #### DFS
-- [BOJ 1987 - 알파벳](https://www.acmicpc.net/problem/1987)
+- [BOJ 1987 - 알파벳](https://www.acmicpc.net/problem/1987) (re)
 
 #### BFS
 - [BOJ 1707 - 이분 그래프](https://www.acmicpc.net/problem/1707)
@@ -12,8 +12,8 @@
 - [BOJ 13460 - 구슬 탈출 2](https://www.acmicpc.net/problem/13460)
 
 #### Binary Search
-- [BOJ 3079 - 입국심사](https://www.acmicpc.net/problem/3079)
-- [BOJ 7453 - 합이 0인 네 정수](https://www.acmicpc.net/problem/7453)
+- [BOJ 3079 - 입국심사](https://www.acmicpc.net/problem/3079) (re)
+- [BOJ 7453 - 합이 0인 네 정수](https://www.acmicpc.net/problem/7453) (re)
 
 #### Dynamic Programming
 - [BOJ 1965 - 상자넣기](https://www.acmicpc.net/problem/1965)
