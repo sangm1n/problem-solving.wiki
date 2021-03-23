@@ -3,7 +3,7 @@
 - [BOJ 1987 - 알파벳](https://www.acmicpc.net/problem/1987) (re)
 
 #### BFS
-- [BOJ 1707 - 이분 그래프](https://www.acmicpc.net/problem/1707)
+- ~[BOJ 1707 - 이분 그래프](https://www.acmicpc.net/problem/1707)~
 - [BOJ 1726 - 로봇](https://www.acmicpc.net/problem/1726)
 - [BOJ 2206 - 벽 부수고 이동하기](https://www.acmicpc.net/problem/2206)
 - [BOJ 2589 - 보물섬](https://www.acmicpc.net/problem/2589)
@@ -16,7 +16,7 @@
 - [BOJ 7453 - 합이 0인 네 정수](https://www.acmicpc.net/problem/7453) (re)
 
 #### Dynamic Programming
-- [BOJ 1965 - 상자넣기](https://www.acmicpc.net/problem/1965)
+- ~[BOJ 1965 - 상자넣기](https://www.acmicpc.net/problem/1965)~
 - [BOJ 2169 - 로봇 조종하기](https://www.acmicpc.net/problem/2169)
 - [BOJ 2565 - 전깃줄](https://www.acmicpc.net/problem/2565)
 - [BOJ 11066 - 파일 합치기](https://www.acmicpc.net/problem/11066)
