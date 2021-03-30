@@ -20,7 +20,10 @@
 - [BOJ 2169 - 로봇 조종하기](https://www.acmicpc.net/problem/2169)
 - [BOJ 2565 - 전깃줄](https://www.acmicpc.net/problem/2565)
 - [BOJ 11066 - 파일 합치기](https://www.acmicpc.net/problem/11066)
-- [BOJ 12015 - 가장 긴 증가하는 부분 수열 2](https://sangminlog.tistory.com/entry/boj-12015)
+- [BOJ 12015 - 가장 긴 증가하는 부분 수열 2](https://www.acmicpc.net/problem/12015)
+
+#### Simulation
+- [BOJ 14503 - 로봇 청소기](https://www.acmicpc.net/problem/14503)
 
 #### Knapsack Problem
 - [BOJ 1535 - 안녕](https://www.acmicpc.net/problem/1535)
