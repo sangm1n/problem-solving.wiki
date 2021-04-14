@@ -10,6 +10,7 @@
 - [BOJ 3055 - 탈출](https://www.acmicpc.net/problem/3055)
 - [BOJ 13459 - 구슬 탈출](https://www.acmicpc.net/problem/13459)
 - [BOJ 13460 - 구슬 탈출 2](https://www.acmicpc.net/problem/13460)
+- [BOJ 16928 - 뱀과 사다리 게임](https://www.acmicpc.net/problem/16928)
 
 #### Binary Search
 - [BOJ 3079 - 입국심사](https://www.acmicpc.net/problem/3079) (re)
